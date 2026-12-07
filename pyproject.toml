@@ -26,7 +26,7 @@ dependencies = [
     "reportlab==5.1.2",
     "SQLAlchemy==2.1.9",
     "xlrd==2.0.2",
-    "XlsxWriter==3.3.3",
+    "XlsxWriter==3.3.4",
 ]
 
 [project.optional-dependencies]
